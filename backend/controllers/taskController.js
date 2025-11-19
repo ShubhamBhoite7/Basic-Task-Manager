@@ -1,4 +1,4 @@
-import Task from "../models/taskModel";
+import Task from "../models/taskModel.js";
 
 export const createTask = async (req, res, next) => {
   try {
