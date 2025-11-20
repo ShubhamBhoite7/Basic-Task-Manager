@@ -1,0 +1,63 @@
+.item {
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    padding: 0.75rem;
+    margin-bottom: 0.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 0.5rem;
+  }
+  
+  .content {
+    flex: 1;
+  }
+  
+  .title {
+    margin: 0 0 0.25rem 0;
+  }
+  
+  .description {
+    margin: 0 0 0.25rem 0;
+  }
+  
+  .meta {
+    margin: 0;
+    font-size: 0.85rem;
+    color: #555;
+  }
+  
+  .status-pending {
+    color: gray;
+  }
+  
+  .status-in-progress {
+    color: orange;
+  }
+  
+  .status-completed {
+    color: green;
+  }
+  
+  .actions {
+    white-space: nowrap;
+  }
+  
+  .editBtn,
+  .deleteBtn {
+    padding: 0.3rem 0.6rem;
+    border-radius: 4px;
+    border: none;
+    cursor: pointer;
+  }
+  
+  .editBtn {
+    margin-right: 0.5rem;
+    background-color: #e5e7eb;
+  }
+  
+  .deleteBtn {
+    background-color: #ef4444;
+    color: white;
+  }
+  
